@@ -1,0 +1,5 @@
+outs:
+- md5: 75efb76a1cac10a70d763859c117bfa0
+  size: 39985
+  hash: md5
+  path: model_terbaik.pkl

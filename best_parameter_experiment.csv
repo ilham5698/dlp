@@ -1,0 +1,4 @@
+Parameter,Value,Model Metric,Score
+n_estimators,100,R2 Score,1.0
+max_depth,10,MAE,0.0
+random_state,42,Status,OPTIMAL

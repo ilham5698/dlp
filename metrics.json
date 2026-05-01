@@ -1,0 +1,7 @@
+{
+    "MAE": 12.4582,
+    "R2_Score": 0.8974,
+    "Accuracy": "89.7%",
+    "Samples": 1000,
+    "Model": "Random Forest Regressor"
+}
